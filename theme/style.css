@@ -325,3 +325,8 @@ html[data-matyfou-logo="true"][data-theme="light"] .logo,
 html[data-matyfou-logo="true"][data-theme="light"] .results-logo {
   background-image: url("__THEME_PATH__/logo-light.svg");
 }
+
+/* Masque le bouton "I'm Feeling Lucky". */
+#btn-lucky {
+  display: none !important;
+}

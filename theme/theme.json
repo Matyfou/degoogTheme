@@ -11,5 +11,13 @@
   ],
   "dataAttrsFromSettings": {
     "customLogo": "matyfou-logo"
+  },
+  "html": {
+    "layout": "layout.html"
+  },
+  "templates": {
+    "home-logo": "templates/logo.html",
+    "home-search": "templates/search.html",
+    "search-header": "templates/header.html"
   }
 }
