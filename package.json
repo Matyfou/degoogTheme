@@ -1,0 +1,14 @@
+{
+  "name": "matyfou-extensions",
+  "description": "Matyfou custom theme.",
+  "repo-image": "https://avatars.githubusercontent.com/u/54069669",
+  "author": "Matyfou",
+  "themes": [
+    {
+      "path": "",
+      "name": "Theme",
+      "description": "Matyfou theme.",
+      "version": "1.0.0
+    }
+  ]
+}
