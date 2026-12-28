@@ -1,0 +1,15 @@
+{
+  "name": "Matyfou Theme",
+  "description": "The Matyfou good fast style",
+  "css": "style.css",
+  "settingsSchema": [
+    {
+      "key": "customLogo",
+      "label": "Matysearch logo",
+      "type": "toggle"
+    }
+  ],
+  "dataAttrsFromSettings": {
+    "customLogo": "matyfou-logo"
+  }
+}
