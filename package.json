@@ -5,7 +5,7 @@
   "author": "Matyfou",
   "themes": [
     {
-      "path": "",
+      "path": "theme",
       "name": "Theme",
       "description": "Matyfou theme.",
       "version": "1.0.0
