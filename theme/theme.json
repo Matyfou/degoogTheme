@@ -3,7 +3,8 @@
   "description": "The Matyfou good fast style",
   "css": "style.css",
   "html": {
-    "layout": "layout.html"
+    "layout": "layout.html",
+    "index": "index.html"
   },
   "templates": {
     "home-logo": "templates/logo.html",

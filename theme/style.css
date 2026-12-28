@@ -302,39 +302,23 @@ a:visited {
   display: none !important;
 }
 
-/* Logo : icône à gauche, "MatySearch" à droite. */
-@font-face {
-  font-family: "Comic Neue";
-  src: url("__THEME_PATH__/comic-neue.woff2") format("woff2");
-  font-weight: 400;
-}
-
-.logo,
-.results-logo {
-  display: inline-flex !important;
-  align-items: center;
-  gap: 0.25em;
-}
-
-.ms-icon {
-  width: 1.1em;
-  height: 1.1em;
-  flex: none;
+/* Logo complet (image + texte) contenu dans le SVG. */
+.ms-logo {
+  display: inline-block;
+  height: 1.4em;
+  aspect-ratio: 1107 / 200;
+  max-width: 100%;
   background: url("__THEME_PATH__/logo.svg") center / contain no-repeat;
 }
 
-body .ms-name.ms-name {
-  font-family: "Comic Sans MS", "Comic Neue", cursive !important;
-  font-weight: 400 !important;
-  color: var(--text-primary);
-}
-
 @media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) .ms-icon {
+  :root:not([data-theme="dark"]) .ms-logo {
     background-image: url("__THEME_PATH__/logo-light.svg");
   }
 }
 
-[data-theme="light"] .ms-icon {
+[data-theme="light"] .ms-logo {
   background-image: url("__THEME_PATH__/logo-light.svg");
 }
+
+.results-logo .ms-logo { height: 1.3em; }
