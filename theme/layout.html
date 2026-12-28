@@ -3,11 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="{{t:app.description}}" />
+    <meta name="description" content="MatySearch" />
     <link
       rel="icon"
-      href="/public/favicon/favicon.ico?v=__APP_VERSION__"
-      type="image/x-icon"
+      href="__THEME_PATH__/logo.svg" type="image/svg+xml"
     />
     <link
       rel="manifest"
@@ -17,10 +16,10 @@
     <link
       rel="search"
       type="application/opensearchdescription+xml"
-      title="Matysearch"
+      title="MatySearch"
       href="/opensearch.xml"
     />
-    <title>Matysearch</title>
+    <title>MatySearch</title>
     <script>
       (function () {
         var t = localStorage.getItem("theme");
@@ -50,5 +49,15 @@
   <body __BODY_CLASS__>
     __PAGE_CONTENT__ __THEME_TEMPLATES__
     <script type="module" src="/public/app.js?v=__APP_VERSION__"></script>
+    <script>
+      (() => {
+        const fix = () => {
+          const t = document.title.replace(/degoog/gi, "MatySearch");
+          if (t !== document.title) document.title = t;
+        };
+        new MutationObserver(fix).observe(document.querySelector("title"), { childList: true });
+        fix();
+      })();
+    </script>
   </body>
 </html>

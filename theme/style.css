@@ -297,36 +297,44 @@ a:visited {
   color: var(--mf-accent-alt) !important;
 }
 
-/* Logo image actif seulement avec l'option "Matyfou logo" du thème. */
-html[data-matyfou-logo="true"] .logo,
-html[data-matyfou-logo="true"] .results-logo {
-  display: inline-block;
-  width: 4.25em;
-  height: 1.2em;
-  background-image: url("__THEME_PATH__/logo.svg");
-  background-repeat: no-repeat;
-  background-position: left center;
-  background-size: contain;
+/* Masque le bouton "I'm Feeling Lucky". */
+#btn-lucky {
+  display: none !important;
 }
 
-html[data-matyfou-logo="true"] .logo span,
-html[data-matyfou-logo="true"] .results-logo span {
-  display: none;
+/* Logo : icône à gauche, "MatySearch" à droite. */
+@font-face {
+  font-family: "Comic Neue";
+  src: url("__THEME_PATH__/comic-neue.woff2") format("woff2");
+  font-weight: 400;
+}
+
+.logo,
+.results-logo {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.25em;
+}
+
+.ms-icon {
+  width: 1.1em;
+  height: 1.1em;
+  flex: none;
+  background: url("__THEME_PATH__/logo.svg") center / contain no-repeat;
+}
+
+body .ms-name.ms-name {
+  font-family: "Comic Sans MS", "Comic Neue", cursive !important;
+  font-weight: 400 !important;
+  color: var(--text-primary);
 }
 
 @media (prefers-color-scheme: light) {
-  html[data-matyfou-logo="true"]:not([data-theme="dark"]) .logo,
-  html[data-matyfou-logo="true"]:not([data-theme="dark"]) .results-logo {
+  :root:not([data-theme="dark"]) .ms-icon {
     background-image: url("__THEME_PATH__/logo-light.svg");
   }
 }
 
-html[data-matyfou-logo="true"][data-theme="light"] .logo,
-html[data-matyfou-logo="true"][data-theme="light"] .results-logo {
+[data-theme="light"] .ms-icon {
   background-image: url("__THEME_PATH__/logo-light.svg");
-}
-
-/* Masque le bouton "I'm Feeling Lucky". */
-#btn-lucky {
-  display: none !important;
 }

@@ -2,22 +2,13 @@
   "name": "Matyfou Theme",
   "description": "The Matyfou good fast style",
   "css": "style.css",
-  "settingsSchema": [
-    {
-      "key": "customLogo",
-      "label": "Matysearch logo",
-      "type": "toggle"
-    }
-  ],
-  "dataAttrsFromSettings": {
-    "customLogo": "matyfou-logo"
-  },
   "html": {
     "layout": "layout.html"
   },
   "templates": {
     "home-logo": "templates/logo.html",
     "home-search": "templates/search.html",
-    "search-header": "templates/header.html"
+    "search-header": "templates/header.html",
+    "home-footer": "templates/footer.html"
   }
 }
